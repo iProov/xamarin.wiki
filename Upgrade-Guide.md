@@ -1,3 +1,13 @@
+## iProov.iOS: Upgrading to v9.0
+
+Consult the native upgrade [here](https://github.com/iProov/ios/wiki/Upgrade-Guide).
+
+The changes which apply to Objective-C class names also apply to Xamarin (e.g. `Options` is now `IPOptions`, etc).
+
+## iProov.Android: Upgrading to v7.0
+
+Consult the native upgrade guide [here](https://github.com/iProov/android/wiki/Upgrade-Guide).
+
 ## iProov.Android: Upgrading from v5.0.0 to v5.1.0
 
 ### Launching the SDK
