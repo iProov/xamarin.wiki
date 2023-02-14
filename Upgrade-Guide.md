@@ -1,3 +1,11 @@
+## iProov.iOS: Upgrading to v10.0
+
+The changes in the native SDK apply to Xamarin. Consult the native upgrade [here](https://github.com/iProov/ios/wiki/Upgrade-Guide).
+
+## iProov.Android: Upgrading to v8.0
+
+The changes in the native SDK apply to Xamarin. Consult the native upgrade guide [here](https://github.com/iProov/android/wiki/Upgrade-Guide).
+
 ## iProov.iOS: Upgrading to v9.0
 
 Consult the native upgrade [here](https://github.com/iProov/ios/wiki/Upgrade-Guide).
