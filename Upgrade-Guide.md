@@ -1,3 +1,13 @@
+## Upgrading to iProov.iOS v10.1.3 and iProov.Android v8.3.1
+
+If your connection does not use a reverse proxy then our default pinned certificates become invalid on 9th Dec 2023.
+
+All apps will no longer be able to use iProov without this update.
+
+Don't worry, even if you are using a reverse proxy or don't know, this update will not affect that, so you can add the version safely either way.
+
+These patch versions simply have a new certificate added to our default certificates, which extends your uninterrupted service until 2027.
+
 ## iProov.iOS: Upgrading to v10.0
 
 The changes in the native SDK apply to Xamarin. Consult the native upgrade [here](https://github.com/iProov/ios/wiki/Upgrade-Guide).
