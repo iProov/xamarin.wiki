@@ -1,3 +1,44 @@
+## Upgrading to iProov.iOS v11.0.0 and iProov.Android v9.0.1
+
+### Changes on iOS
+
+`IProov.LaunchWithStreamingURL` now requires the `streamingUrl` to be provided as a `NSUrl`.
+
+```csharp
+IProov.LaunchWithStreamingURL(new NSUrl(Credentials.BASE_URL), token, options,
+   ...
+);
+```
+
+
+### Changed API to U.S. English spelling of "Canceled"
+
+The following U.S. English naming conventions have been adopted. References to `Cancelled` have been changed to `Canceled` for both platforms.
+
+#### iOS
+
+```csharp
+IProov.LaunchWithStreamingURL(new NSUrl(Credentials.BASE_URL), token, options,
+   ...
+   canceled: (canceler) =>
+   {
+     BTProgressHUD.ShowToast($"Canceled by {canceler}", maskType: MaskType.Black);
+   },
+   ...
+);
+```
+
+#### Android
+
+`IProov.Canceller` now becomes `IProov.Canceler`, and the `onCancelled` method from `IProovCallbackLauncher.IListener` now becomes `onCanceled`.
+
+```csharp
+public void OnCanceled(IProov.Canceler canceler)
+  {
+     var canceledBy = canceler.Name();
+  }
+```
+
 ## Upgrading to iProov.iOS v10.1.3 and iProov.Android v8.3.1
 
 If your connection does not use a reverse proxy then our default pinned certificates become invalid on 9th Dec 2023.
